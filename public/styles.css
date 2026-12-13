@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "anthropic-sans";
+  src: url("/_fudario/anthropic-sans.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+  font-feature-settings: "dlig" 0, "pnum" 1;
+  unicode-range: U+0-A3, U+A5-3C8, U+3CA-DFFF, U+E140-10FFFF;
+}
+
+@font-face {
+  font-family: "anthropic-sans-roman-fallback";
+  src: url("/_fudario/anthropic-sans-roman-fallback.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+  font-feature-settings: "dlig" 0;
+  unicode-range: U+A4, U+E000-E13F;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: #202124;
+  font: 14px "anthropic-sans", "anthropic-sans-roman-fallback", system-ui,
+    "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+form {
+  width: min(340px, calc(100vw - 40px));
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+h1 { grid-column: 1 / -1; margin: 0; font: inherit; }
+
+input, button {
+  height: 38px;
+  border: 1px solid #d5d5d5;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+input { min-width: 0; padding: 0 10px; }
+input:focus { outline: 2px solid #b9c8e8; outline-offset: 1px; }
+button { padding: 0 14px; cursor: pointer; }
+button:disabled { cursor: wait; opacity: 0.65; }
+button:focus-visible { outline: 2px solid #b9c8e8; outline-offset: 2px; }

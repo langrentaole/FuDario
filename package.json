@@ -1,0 +1,14 @@
+{
+  "name": "fudario",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "基于 SessionKey 的本机 Claude 网页直连镜像入口，支持切换账号。",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "go test -race -count=1 ./..."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
